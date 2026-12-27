@@ -1,0 +1,9 @@
+// CC0-1.0 Karplus-Strong Physical-Modeled Plucked Harp
+<global>
+ampeg_attack=0.001
+ampeg_release=0.55
+
+<region> sample=samples/plucked_harp/harp_c3.wav pitch_keycenter=48 lokey=36 hikey=52
+<region> sample=samples/plucked_harp/harp_g3.wav pitch_keycenter=55 lokey=53 hikey=59
+<region> sample=samples/plucked_harp/harp_d4.wav pitch_keycenter=62 lokey=60 hikey=67
+<region> sample=samples/plucked_harp/harp_a4.wav pitch_keycenter=69 lokey=68 hikey=96

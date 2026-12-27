@@ -1,0 +1,12 @@
+// CC0-1.0 Synthetic Stereo Ensemble Warm Strings
+<global>
+ampeg_attack=0.14
+ampeg_release=0.45
+fil_type=lpf_2p
+cutoff=3600
+cutoff_oncc1=4200
+
+<region> sample=samples/warm_strings/strings_c2.wav pitch_keycenter=36 lokey=24 hikey=43
+<region> sample=samples/warm_strings/strings_c3.wav pitch_keycenter=48 lokey=44 hikey=55
+<region> sample=samples/warm_strings/strings_c4.wav pitch_keycenter=60 lokey=56 hikey=67
+<region> sample=samples/warm_strings/strings_c5.wav pitch_keycenter=72 lokey=68 hikey=96

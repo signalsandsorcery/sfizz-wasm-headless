@@ -1,0 +1,12 @@
+// CC0-1.0 Synthetic Upright Acoustic Bass
+<global>
+ampeg_attack=0.003
+ampeg_release=0.18
+fil_type=lpf_2p
+cutoff=1800
+fil_veltrack=2200
+
+<region> sample=samples/acoustic_bass/bass_e1.wav pitch_keycenter=28 lokey=21 hikey=31
+<region> sample=samples/acoustic_bass/bass_a1.wav pitch_keycenter=33 lokey=32 hikey=36
+<region> sample=samples/acoustic_bass/bass_d2.wav pitch_keycenter=38 lokey=37 hikey=41
+<region> sample=samples/acoustic_bass/bass_g2.wav pitch_keycenter=43 lokey=42 hikey=64

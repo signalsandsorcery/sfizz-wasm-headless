@@ -109,4 +109,10 @@ if(SFIZZ_DEVTOOLS)
     add_subdirectory(devtools)
 endif()
 
+option_ex(SFIZZ_WASM "Enable headless WebAssembly WEB_INSTRUMENT_ABI_V1 target" EMSCRIPTEN)
+if(SFIZZ_WASM)
+    add_subdirectory(src/sfizz-wasm)
+endif()
+
 show_build_info_if_needed()
+
