@@ -478,6 +478,7 @@ def build_starter_pack(presets_dir: Path, assets_dir: Path) -> tuple[list[dict[s
                 "license": "CC0-1.0",
                 "category": inst["category"],
                 "role": inst["role"],
+                "fxpPath": sfz_rel,
                 "sfzPath": sfz_rel,
                 "sizeBytes": len(sfz_bytes),
                 "sha256": sha256_bytes(sfz_bytes),
