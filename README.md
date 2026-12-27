@@ -154,3 +154,14 @@ The sfizz library also uses in some subprojects:
 
 [AppVeyor Build Status]: https://img.shields.io/appveyor/ci/sfztools/sfizz.svg?label=Windows&style=popout&logo=appveyor
 [Travis Build Status]:   https://img.shields.io/travis/com/sfztools/sfizz.svg?label=Linux&style=popout&logo=travis
+
+## Headless WebAssembly Build (`WEB_INSTRUMENT_ABI_V1`)
+
+This fork adds a 100% permissive (`BSD-2-Clause`, zero LGPL/GPL dependencies) headless WebAssembly target (`sfizz_headless.wasm`, `sfizz_headless.mjs`, and `sfizz_headless.worklet.mjs`) registered on `globalThis.webInstruments["sfizz-wasm"]` (`0x46574901`), plus a CC0 multi-region `.sfz` starter pack generator. See [`SOURCE.md`](SOURCE.md) for ABI and build details.
+
+```bash
+source /path/to/emsdk/emsdk_env.sh
+./scripts/build-wasm.sh
+node scripts/smoke-test-wasm.mjs
+```
+

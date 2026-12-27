@@ -1,0 +1,11 @@
+// CC0-1.0 GM-Mapped Studio Drum Kit
+<global>
+loop_mode=one_shot
+ampeg_release=0.35
+
+<region> sample=samples/studio_drum_kit/kick.wav key=36 pan=0
+<region> sample=samples/studio_drum_kit/snare.wav key=38 pan=0
+<region> sample=samples/studio_drum_kit/hat_closed.wav key=42 group=1 off_by=1 pan=-25
+<region> sample=samples/studio_drum_kit/tom_low.wav key=45 pan=20
+<region> sample=samples/studio_drum_kit/hat_open.wav key=46 group=1 off_by=1 pan=-25
+<region> sample=samples/studio_drum_kit/crash.wav key=49 pan=30

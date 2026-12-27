@@ -29,3 +29,6 @@ clients/sfzprint
 .kak.tags.namecache
 .clangd
 venv
+build-wasm/
+dist-web/
+

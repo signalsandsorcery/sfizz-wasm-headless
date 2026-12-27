@@ -1,0 +1,18 @@
+// CC0-1.0 Synthetic Multi-Region Electric Piano
+<global>
+ampeg_attack=0.003
+ampeg_decay=1.4
+ampeg_sustain=25
+ampeg_release=0.28
+fil_type=lpf_2p
+cutoff=2400
+fil_veltrack=4800
+
+<region> sample=samples/electric_piano/ep_c2_soft.wav pitch_keycenter=36 lokey=21 hikey=41 lovel=1 hivel=84
+<region> sample=samples/electric_piano/ep_c2_bark.wav pitch_keycenter=36 lokey=21 hikey=41 lovel=85 hivel=127
+<region> sample=samples/electric_piano/ep_c3_soft.wav pitch_keycenter=48 lokey=42 hikey=53 lovel=1 hivel=84
+<region> sample=samples/electric_piano/ep_c3_bark.wav pitch_keycenter=48 lokey=42 hikey=53 lovel=85 hivel=127
+<region> sample=samples/electric_piano/ep_c4_soft.wav pitch_keycenter=60 lokey=54 hikey=65 lovel=1 hivel=84
+<region> sample=samples/electric_piano/ep_c4_bark.wav pitch_keycenter=60 lokey=54 hikey=65 lovel=85 hivel=127
+<region> sample=samples/electric_piano/ep_c5_soft.wav pitch_keycenter=72 lokey=66 hikey=108 lovel=1 hivel=84
+<region> sample=samples/electric_piano/ep_c5_bark.wav pitch_keycenter=72 lokey=66 hikey=108 lovel=85 hivel=127
