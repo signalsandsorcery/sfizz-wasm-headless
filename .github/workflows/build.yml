@@ -535,13 +535,14 @@ jobs:
   # The programs for the users, which run without installing anything else. The
   # jobs above build the library, with the libraries and the runtime of their system.
   build_programs:
+    if: github.repository_owner == 'sfztools' # the original project's own builds
     name: Portable programs
     uses: ./.github/workflows/programs.yml
     with:
       version: ${{ github.ref_type == 'tag' && github.ref_name || 'dev' }}
 
   archive_source_code:
-    if: github.ref_type == 'tag' || github.ref_name == 'release-test'
+    if: github.repository_owner == 'sfztools' && (github.ref_type == 'tag' || github.ref_name == 'release-test')
     name: Source code archive
     runs-on: ubuntu-26.04
     timeout-minutes: 10
@@ -580,7 +581,7 @@ jobs:
           path: "${{ github.workspace }}/${{ env.install_name }}.tar.gz"
 
   deploy:
-    if: github.ref_type == 'tag'
+    if: github.repository_owner == 'sfztools' && github.ref_type == 'tag'
     runs-on: ubuntu-26.04
     permissions:
       contents: write

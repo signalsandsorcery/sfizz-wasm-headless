@@ -15,6 +15,7 @@ permissions:
 
 jobs:
   check:
+    if: github.repository_owner == 'sfztools' # the original project's own builds
     name: Look for changes
     runs-on: ubuntu-26.04
     outputs:

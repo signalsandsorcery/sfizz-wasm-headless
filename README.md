@@ -1,3 +1,8 @@
+> **This is a fork of [sfizz](https://github.com/sfztools/sfizz) that adds a headless WebAssembly build** of
+> the sampler for AudioWorklet hosts, under the same BSD-2-Clause licence. It is not
+> affiliated with or endorsed by the sfizz project. What it contains and how to build it: [SOURCE.md](SOURCE.md). Everything
+> below is the original project's README, with a section on this build added.
+
 # sfizz
 
 [![build actions]](https://github.com/sfztools/sfizz/actions)
